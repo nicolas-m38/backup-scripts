@@ -1,0 +1,7 @@
+# nicolas-m38/backup-scripts
+coverage/
+.direnv/
+.DS_Store
+.env.local
+*.tar.gz
+.env
